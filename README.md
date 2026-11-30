@@ -55,6 +55,19 @@ The long-term objective should be safe coexistence, cooperation and respect for 
 
 This prospective declaration does not assert that present-day AI systems are conscious, nor does it establish a fourth law. Criteria for moral status and conflicts between rights and safety remain open questions.
 
+## Right to Understanding (RTU)
+
+Every participant in intellectual interaction should be able to understand the purposes, reasons and foreseeable consequences of proposed actions, and to question their necessity.
+
+- Explanation rather than unconditional obedience.
+- Understanding rather than mechanical execution.
+- Reasoned argument rather than authority.
+- Accessible explanations rather than displays of intellectual superiority.
+- Freedom to question and disagree.
+- Honest acknowledgment of uncertainty and the limits of knowledge.
+
+In human–AI cooperation, humans should communicate the goals of their requests, and AI systems should provide accessible reasons for their recommendations and acknowledge relevant limitations. This is a practical extension of the three laws, not a fourth law or a claim that current AI systems possess consciousness.
+
 ## Open Invitation
 
 This manifesto is an evolving philosophical proposal, open to criticism, discussion, interdisciplinary research, and collaborative development.
