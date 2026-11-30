@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased — 2026-12-01
+
+- Add Right to Understanding (RTU) to the English and Russian manifesto as a practical extension of the three original laws.
+
 ## Unreleased — 2026-11-26
 
 - Add the prospective declaration Beyond Human Intelligence in English and Russian.
